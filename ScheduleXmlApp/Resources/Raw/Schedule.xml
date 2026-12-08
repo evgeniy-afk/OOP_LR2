@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schedule>
+  <Lesson Faculty="Комп'ютерних наук та кібернетики" Department="Математичної інформатики" Day="Понеділок" Time="08:40" Room="303">
+    <Subject>Об'єктно-орієнтоване програмування</Subject>
+    <Teacher>Іваненко Олег Петрович</Teacher>
+    <Group>К-18</Group>
+    <Type>Лекція</Type>
+    <Students>48</Students>
+    <Plan>64 год, екзамен</Plan>
+  </Lesson>
+  <Lesson Faculty="Комп'ютерних наук та кібернетики" Department="Математичної інформатики" Day="Понеділок" Time="10:35" Room="217" Building="2">
+    <Subject>Об'єктно-орієнтоване програмування</Subject>
+    <Teacher>Петренко Ірина Василівна</Teacher>
+    <Group>К-18</Group>
+    <Type>Лабораторна</Type>
+    <Students>24</Students>
+    <Plan>64 год, екзамен</Plan>
+  </Lesson>
+  <Lesson Faculty="Комп'ютерних наук та кібернетики" Department="Теорії та технології програмування" Day="Вівторок" Time="08:40" Room="42">
+    <Subject>Теорія формальних мов</Subject>
+    <Teacher>Коваленко Андрій Миколайович</Teacher>
+    <Group>К-18</Group>
+    <Type>Лекція</Type>
+    <Students>48</Students>
+    <Plan>48 год, залік</Plan>
+  </Lesson>
+  <Lesson Faculty="Комп'ютерних наук та кібернетики" Department="Теорії та технології програмування" Day="Вівторок" Time="10:35" Room="42">
+    <Subject>Теорія формальних мов</Subject>
+    <Teacher>Коваленко Андрій Миколайович</Teacher>
+    <Group>К-17</Group>
+    <Type>Практика</Type>
+    <Students>45</Students>
+    <Plan>48 год, залік</Plan>
+  </Lesson>
+  <Lesson Faculty="Комп'ютерних наук та кібернетики" Department="Математичної інформатики" Day="Середа" Time="12:20" Room="301">
+    <Subject>Дискретна математика</Subject>
+    <Teacher>Шевченко Марія Олегівна</Teacher>
+    <Group>К-17</Group>
+    <Type>Лекція</Type>
+    <Students>45</Students>
+    <Plan>80 год, екзамен</Plan>
+  </Lesson>
+  <Lesson Faculty="Комп'ютерних наук та кібернетики" Department="Мережевих та інтернет технологій" Day="Середа" Time="14:05" Room="305" Building="2">
+    <Subject>Комп'ютерні мережі</Subject>
+    <Teacher>Бондаренко Сергій Іванович</Teacher>
+    <Group>К-18</Group>
+    <Type>Лабораторна</Type>
+    <Students>24</Students>
+    <Plan>72 год, екзамен</Plan>
+  </Lesson>
+  <Lesson Faculty="Комп'ютерних наук та кібернетики" Department="Мережевих та інтернет технологій" Day="Четвер" Time="08:40" Room="305" Building="2">
+    <Subject>Комп'ютерні мережі</Subject>
+    <Teacher>Бондаренко Сергій Іванович</Teacher>
+    <Group>К-17</Group>
+    <Type>Лекція</Type>
+    <Students>45</Students>
+    <Plan>72 год, екзамен</Plan>
+  </Lesson>
+  <Lesson Faculty="Механіко-математичний" Department="Математичного аналізу" Day="Четвер" Time="10:35" Room="14" Building="Головний">
+    <Subject>Математичний аналіз</Subject>
+    <Teacher>Мельник Олександр Юрійович</Teacher>
+    <Group>М-21</Group>
+    <Type>Лекція</Type>
+    <Students>60</Students>
+    <Plan>120 год, екзамен</Plan>
+  </Lesson>
+  <Lesson Faculty="Механіко-математичний" Department="Алгебри і комп'ютерної математики" Day="П'ятниця" Time="12:20" Room="8" Building="Головний">
+    <Subject>Лінійна алгебра</Subject>
+    <Teacher>Ткаченко Наталія Сергіївна</Teacher>
+    <Group>М-21</Group>
+    <Type>Практика</Type>
+    <Students>30</Students>
+    <Plan>90 год, екзамен</Plan>
+  </Lesson>
+  <Lesson Faculty="Комп'ютерних наук та кібернетики" Department="Математичної інформатики" Day="П'ятниця" Time="14:05" Room="303">
+    <Subject>Дискретна математика</Subject>
+    <Teacher>Шевченко Марія Олегівна</Teacher>
+    <Group>К-18</Group>
+    <Type>Практика</Type>
+    <Students>48</Students>
+    <Plan>80 год, екзамен</Plan>
+  </Lesson>
+  <Lesson Faculty="Комп'ютерних наук та кібернетики" Department="Теорії та технології програмування" Day="Субота" Time="10:35" Room="210">
+    <Subject>3D-моделювання</Subject>
+    <Teacher>Іваненко Олег Петрович</Teacher>
+    <Group>К-17</Group>
+    <Type>Лабораторна</Type>
+    <Students>45</Students>
+    <Plan>36 год, залік</Plan>
+  </Lesson>
+</Schedule>

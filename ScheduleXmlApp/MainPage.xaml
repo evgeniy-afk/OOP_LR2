@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ScheduleXmlApp.MainPage"
+             Title="Розклад занять — ЛР2">
+
+    <Grid RowDefinitions="Auto,*" ColumnDefinitions="380,*" Padding="12" ColumnSpacing="16" RowSpacing="10">
+
+        <HorizontalStackLayout Grid.ColumnSpan="2" Spacing="8">
+            <Button Text="Відкрити XML" Clicked="OnOpenClicked" />
+            <Button Text="Відкрити приклад" Clicked="OnOpenSampleClicked" />
+            <Label x:Name="FileLabel" Text="Файл не вибрано" VerticalOptions="Center" TextColor="Gray" />
+        </HorizontalStackLayout>
+
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Spacing="8">
+                <Label Text="Параметри пошуку" FontAttributes="Bold" FontSize="16" />
+                <Grid x:Name="FiltersGrid" ColumnDefinitions="120,*" ColumnSpacing="8" RowSpacing="6" />
+
+                <Label Text="Ключове слово" />
+                <Entry x:Name="KeywordEntry" Placeholder="напр.: лекція, Коваленко" ClearButtonVisibility="WhileEditing" />
+
+                <Label Text="Спосіб аналізу" FontAttributes="Bold" Margin="0,8,0,0" />
+                <RadioButton x:Name="SaxRadio" Content="SAX API" GroupName="Method" />
+                <RadioButton x:Name="DomRadio" Content="DOM API" GroupName="Method" />
+                <RadioButton x:Name="LinqRadio" Content="LINQ to XML" GroupName="Method" IsChecked="True" />
+
+                <FlexLayout Wrap="Wrap" Margin="0,8,0,0">
+                    <Button Text="Пошук" Clicked="OnSearchClicked" Margin="2" />
+                    <Button Text="Clear" Clicked="OnClearClicked" Margin="2"
+                            ToolTipProperties.Text="Очистити результати та параметри пошуку" />
+                    <Button Text="Зберегти HTML" Clicked="OnHtmlClicked" Margin="2"
+                            ToolTipProperties.Text="Трансформація XSL → HTML (результати пошуку або весь файл)" />
+                    <Button Text="Довідка" Clicked="OnHelpClicked" Margin="2" />
+                    <Button Text="Вихід" Clicked="OnExitClicked" Margin="2" />
+                </FlexLayout>
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <Grid Grid.Row="1" Grid.Column="1" RowDefinitions="Auto,Auto,*" RowSpacing="6">
+            <Label x:Name="ResultsHeader" Text="Результати" FontAttributes="Bold" FontSize="16" />
+            <Label x:Name="QueryLabel" Grid.Row="1" FontFamily="Consolas" FontSize="12" TextColor="Gray" />
+            <Editor x:Name="OutputEditor" Grid.Row="2" IsReadOnly="True" FontSize="14" />
+        </Grid>
+    </Grid>
+</ContentPage>
